@@ -1,5 +1,4 @@
 # itszzayy.github.io
-[itszayy.html](https://github.com/user-attachments/files/36321333/itszayy.html)
 <!DOCTYPE html>
 <html lang="ru">
 <head>
